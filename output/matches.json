@@ -12,7 +12,7 @@
     "time": "04:00 AM",
     "start_timestamp_ms": 1795816800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "116/6 | India trail by 240 runs",
+    "description": "356 & 36/1 | New Zealand lead by 146 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -49,19 +49,19 @@
     ]
   },
   {
-    "id": "foot_401933723_20261129",
+    "id": "foot_401933726_20261129",
     "category": "Football",
     "event_name": "American MLS",
     "league_priority": 9,
-    "team1": "Philadelphia Union",
-    "team2": "New England Revolution",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+    "team1": "LAFC",
+    "team2": "St. Louis CITY SC",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
     "date": "2026-11-29",
-    "time": "03:30 AM",
-    "start_timestamp_ms": 1795901400000,
+    "time": "07:30 AM",
+    "start_timestamp_ms": 1795915800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "0 : 0 | 17'",
+    "description": "3 : 0 | HT",
     "meta_keywords": "LIVE",
     "official_tv": [
       "Apple TV"
@@ -112,7 +112,7 @@
     "time": "04:00 AM",
     "start_timestamp_ms": 1795903200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "116/6 | India trail by 240 runs",
+    "description": "356 & 36/1 | New Zealand lead by 146 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -145,6 +145,58 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1543982_20261129",
+    "category": "Cricket",
+    "event_name": "Women's Big Bash League",
+    "league_priority": 14,
+    "team1": "Brisbane Heat Women",
+    "team2": "Perth Scorchers Women",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/896397.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/896405.png",
+    "date": "2026-11-29",
+    "time": "07:00 AM",
+    "start_timestamp_ms": 1795914000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "161/8 | Heat won toss & fielded",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "STAR SPORTS 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/1065/master.m3u8",
+        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+      },
+      {
+        "title": "STAR SPORTS 2 HINDI HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/377/master.m3u8",
+        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+      },
+      {
+        "title": "STAR SPORTS 2 KANNADA",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/1077/master.m3u8",
+        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
       }
     ]
   },
@@ -570,108 +622,6 @@
     ]
   },
   {
-    "id": "foot_401933722_20261129",
-    "category": "Football",
-    "event_name": "American MLS",
-    "league_priority": 9,
-    "team1": "FC Cincinnati",
-    "team2": "Nashville SC",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/18986.png",
-    "date": "2026-11-29",
-    "time": "05:30 AM",
-    "start_timestamp_ms": 1795908600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "TQL Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Apple TV"
-    ],
-    "stream_ads": [
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "FOX Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-0cj3rny4e3uhs.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=US2700001QY"
-      },
-      {
-        "title": "TSN 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130"
-      },
-      {
-        "title": "TSN 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8?e=1784102518&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7cba9240a1b91322266a3f7c57824bb3"
-      }
-    ]
-  },
-  {
-    "id": "foot_401933726_20261129",
-    "category": "Football",
-    "event_name": "American MLS",
-    "league_priority": 9,
-    "team1": "LAFC",
-    "team2": "St. Louis CITY SC",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-    "date": "2026-11-29",
-    "time": "07:30 AM",
-    "start_timestamp_ms": 1795915800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "BMO Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Apple TV"
-    ],
-    "stream_ads": [
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "FOX Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-0cj3rny4e3uhs.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=US2700001QY"
-      },
-      {
-        "title": "TSN 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130"
-      },
-      {
-        "title": "TSN 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8?e=1784102518&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7cba9240a1b91322266a3f7c57824bb3"
-      }
-    ]
-  },
-  {
     "id": "foot_401933721_20261129",
     "category": "Football",
     "event_name": "American MLS",
@@ -820,58 +770,6 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1543982_20261129",
-    "category": "Cricket",
-    "event_name": "Women's Big Bash League",
-    "league_priority": 14,
-    "team1": "Brisbane Heat Women",
-    "team2": "Perth Scorchers Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/896397.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/896405.png",
-    "date": "2026-11-29",
-    "time": "07:00 AM",
-    "start_timestamp_ms": 1795914000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Karen Rolton Oval, Adelaide",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1065/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/377/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 KANNADA",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1077/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
       }
     ]
   },
@@ -1557,7 +1455,7 @@
     "time": "04:00 AM",
     "start_timestamp_ms": 1795989600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "116/6 | India trail by 240 runs",
+    "description": "356 & 36/1 | New Zealand lead by 146 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -1965,7 +1863,7 @@
     "time": "04:00 AM",
     "start_timestamp_ms": 1796076000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "116/6 | India trail by 240 runs",
+    "description": "356 & 36/1 | New Zealand lead by 146 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -4229,9 +4127,7 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "GEODIS Park",
     "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Apple TV"
-    ],
+    "official_tv": [],
     "stream_ads": [
       {
         "title": "Fox Sports 1",
