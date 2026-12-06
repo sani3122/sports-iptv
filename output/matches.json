@@ -1,57 +1,5 @@
 [
   {
-    "id": "crick_1544879_20261205",
-    "category": "Cricket",
-    "event_name": "Sheffield Shield",
-    "league_priority": 14,
-    "team1": "New South Wales",
-    "team2": "Western Australia",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/387.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/602.png",
-    "date": "2026-12-05",
-    "time": "05:30 AM",
-    "start_timestamp_ms": 1796427000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "405 & 80/7 | NSW lead by 34 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TAMIL",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TELUGU",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1329/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1544881_20261205",
     "category": "Cricket",
     "event_name": "Sheffield Shield",
@@ -64,7 +12,7 @@
     "time": "06:00 AM",
     "start_timestamp_ms": 1796428800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "221 & 0/1 | Tasmania require 317 runs",
+    "description": "221 & 159/8 | Tasmania require 158 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -104,19 +52,19 @@
     ]
   },
   {
-    "id": "crick_1544879_20261206",
+    "id": "crick_1561104_20261206",
     "category": "Cricket",
-    "event_name": "Sheffield Shield",
-    "league_priority": 14,
-    "team1": "New South Wales",
-    "team2": "Western Australia",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/387.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/602.png",
+    "event_name": "ICC Cricket World Cup Qualifier Play-off",
+    "league_priority": 11,
+    "team1": "Nepal",
+    "team2": "Uganda",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/33.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/35.png",
     "date": "2026-12-06",
-    "time": "05:30 AM",
-    "start_timestamp_ms": 1796513400000,
+    "time": "09:15 AM",
+    "start_timestamp_ms": 1796526900000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "405 & 80/7 | NSW lead by 34 runs",
+    "description": "87/2 | Uganda won toss & fielded",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -134,24 +82,72 @@
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL",
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
+      },
+      {
+        "title": "T Sports HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
+      },
+      {
+        "title": "Gazi TV (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
+      }
+    ]
+  },
+  {
+    "id": "crick_1561105_20261206",
+    "category": "Cricket",
+    "event_name": "ICC Cricket World Cup Qualifier Play-off",
+    "league_priority": 11,
+    "team1": "Italy",
+    "team2": "Namibia",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/31.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/28.png",
+    "date": "2026-12-06",
+    "time": "09:15 AM",
+    "start_timestamp_ms": 1796526900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "22/0 | Italy won toss & fielded",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "STAR SPORTS 1 HINDI HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TELUGU",
-        "quality": "Live",
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1329/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
       },
       {
-        "title": "Willow Sports",
-        "quality": "Live",
+        "title": "T Sports HD (BDIX)",
+        "quality": "BDIX · HD",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
+      },
+      {
+        "title": "Gazi TV (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
       }
     ]
   },
@@ -168,7 +164,7 @@
     "time": "06:00 AM",
     "start_timestamp_ms": 1796515200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "221 & 0/1 | Tasmania require 317 runs",
+    "description": "221 & 159/8 | Tasmania require 158 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -634,57 +630,6 @@
     ]
   },
   {
-    "id": "foot_401937601_20261206",
-    "category": "Football",
-    "event_name": "American MLS",
-    "league_priority": 9,
-    "team1": "New England Revolution",
-    "team2": "Columbus Crew",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
-    "date": "2026-12-06",
-    "time": "06:30 AM",
-    "start_timestamp_ms": 1796517000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Gillette Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Apple TV"
-    ],
-    "stream_ads": [
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "Fox Sports HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
-      },
-      {
-        "title": "TSN 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130"
-      },
-      {
-        "title": "TSN 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8?e=1784102518&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7cba9240a1b91322266a3f7c57824bb3"
-      }
-    ]
-  },
-  {
     "id": "foot_401937455_20261206",
     "category": "Football",
     "event_name": "American MLS",
@@ -732,106 +677,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8?e=1784102518&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7cba9240a1b91322266a3f7c57824bb3"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561104_20261206",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Nepal",
-    "team2": "Uganda",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/33.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/35.png",
-    "date": "2026-12-06",
-    "time": "09:15 AM",
-    "start_timestamp_ms": 1796526900000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561105_20261206",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Italy",
-    "team2": "Namibia",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/31.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/28.png",
-    "date": "2026-12-06",
-    "time": "09:15 AM",
-    "start_timestamp_ms": 1796526900000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mulpani Cricket Ground",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
       }
     ]
   },
