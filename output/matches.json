@@ -12,7 +12,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797726600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "384 & 329/8d | Australia require 309 runs",
+    "description": "384 & 329/8d | Australia require 99 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -49,55 +49,6 @@
     ]
   },
   {
-    "id": "crick_1539525_20261221",
-    "category": "Cricket",
-    "event_name": "Bangladesh Women tour of New Zealand 2026/27",
-    "league_priority": 11,
-    "team1": "New Zealand Women",
-    "team2": "Bangladesh Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2563.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/299037.png",
-    "date": "2026-12-21",
-    "time": "04:00 AM",
-    "start_timestamp_ms": 1797804000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "110/4 | NZ Women won toss & fielded",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1528712_20261221",
     "category": "Cricket",
     "event_name": "New Zealand tour of Australia 2026/27",
@@ -110,7 +61,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797813000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "384 & 329/8d | Australia require 309 runs",
+    "description": "384 & 329/8d | Australia require 99 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -159,8 +110,8 @@
     "time": "09:15 AM",
     "start_timestamp_ms": 1797822900000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "meta_keywords": "UPCOMING",
+    "description": "0/0 | Kuwait require 280 runs",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -208,8 +159,8 @@
     "time": "09:15 AM",
     "start_timestamp_ms": 1797822900000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mulpani Cricket Ground",
-    "meta_keywords": "UPCOMING",
+    "description": "264/9 | Uganda won toss & fielded",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -283,7 +234,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -323,6 +274,12 @@
         "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
@@ -333,12 +290,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
       }
     ]
   },
@@ -372,6 +323,12 @@
         "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
@@ -382,12 +339,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
       }
     ]
   },
@@ -430,7 +381,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "DD Sports",
@@ -464,7 +415,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -629,7 +580,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -659,34 +610,34 @@
     ],
     "stream_ads": [
       {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
         "title": "ESPN 2 (United States)",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://45.188.229.33:8000/play/a1ay/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
-      },
-      {
-        "title": "Setanta Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
       }
     ]
   },
@@ -729,7 +680,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "DD Sports",
@@ -778,7 +729,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "DD Sports",
@@ -828,7 +779,7 @@
   {
     "id": "crick_1539526_20261223",
     "category": "Cricket",
-    "event_name": "Bangladesh Women tour of New Zealand 2026/27",
+    "event_name": "ICC Women's Championship",
     "league_priority": 11,
     "team1": "New Zealand Women",
     "team2": "Bangladesh Women",
@@ -842,6 +793,18 @@
     "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
       {
         "title": "T Sports (BDIX)",
         "quality": "BDIX · Live",
@@ -859,18 +822,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
       }
     ]
   },
@@ -913,7 +864,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -1011,7 +962,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -1042,7 +993,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -1091,7 +1042,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -1140,7 +1091,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -1189,7 +1140,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -1238,7 +1189,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -1287,7 +1238,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -2383,16 +2334,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -2420,16 +2371,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -2457,16 +2408,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -2494,16 +2445,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -2531,16 +2482,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -2730,7 +2681,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -2779,7 +2730,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -2810,7 +2761,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -2859,7 +2810,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -2908,7 +2859,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -2960,16 +2911,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -3159,7 +3110,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -3190,7 +3141,7 @@
         "title": "Star Sports Select 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
       },
       {
         "title": "Star Sports Select 2 (BDIX)",
@@ -3355,7 +3306,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Willow Sports",
