@@ -1,250 +1,5 @@
 [
   {
-    "id": "crick_1528712_20261220",
-    "category": "Cricket",
-    "event_name": "New Zealand tour of Australia 2026/27",
-    "league_priority": 11,
-    "team1": "Australia",
-    "team2": "New Zealand",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
-    "date": "2026-12-20",
-    "time": "06:30 AM",
-    "start_timestamp_ms": 1797726600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "384 & 329/8d | Australia require 99 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1528712_20261221",
-    "category": "Cricket",
-    "event_name": "New Zealand tour of Australia 2026/27",
-    "league_priority": 11,
-    "team1": "Australia",
-    "team2": "New Zealand",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
-    "date": "2026-12-21",
-    "time": "06:30 AM",
-    "start_timestamp_ms": 1797813000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "384 & 329/8d | Australia require 99 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561126_20261221",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Nepal",
-    "team2": "Kuwait",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/33.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/38.png",
-    "date": "2026-12-21",
-    "time": "09:15 AM",
-    "start_timestamp_ms": 1797822900000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "0/0 | Kuwait require 280 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561127_20261221",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Canada",
-    "team2": "Uganda",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/17.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/35.png",
-    "date": "2026-12-21",
-    "time": "09:15 AM",
-    "start_timestamp_ms": 1797822900000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "264/9 | Uganda won toss & fielded",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1545505_20261221",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Melbourne Stars",
-    "team2": "Brisbane Heat",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509672.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509668.png",
-    "date": "2026-12-21",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1797840900000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Junction Oval, Melbourne",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      }
-    ]
-  },
-  {
     "id": "foot_401900900_20261221",
     "category": "Football",
     "event_name": "Saudi Pro League",
@@ -257,8 +12,8 @@
     "time": "08:45 PM",
     "start_timestamp_ms": 1797864300000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Prince Faisal bin Fahd Stadium",
-    "meta_keywords": "UPCOMING",
+    "description": "0 : 4 | 80'",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -339,55 +94,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401925381_20261221",
-    "category": "Football",
-    "event_name": "Indian Super League (ISL)",
-    "league_priority": 22,
-    "team1": "Mumbai City FC",
-    "team2": "Inter Kashi",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18002.png",
-    "logo2": "",
-    "date": "2026-12-21",
-    "time": "08:00 PM",
-    "start_timestamp_ms": 1797861600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mumbai Football Arena",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
       }
     ]
   },
@@ -474,9 +180,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -535,9 +241,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -584,9 +290,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -610,16 +316,10 @@
     ],
     "stream_ads": [
       {
-        "title": "ESPN (United States)",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
-      },
-      {
         "title": "ESPN 2 (United States)",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://45.188.229.33:8000/play/a1ay/index.m3u8"
+        "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
         "title": "Premier Sports 1",
@@ -638,6 +338,12 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
       }
     ]
   },
@@ -868,9 +574,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -917,9 +623,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -966,9 +672,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -2526,9 +2232,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -2575,9 +2281,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -2624,9 +2330,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -2685,9 +2391,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -2734,9 +2440,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -2955,9 +2661,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -3004,9 +2710,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -3065,9 +2771,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -3114,9 +2820,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   },
@@ -3200,9 +2906,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -3249,9 +2955,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -3310,9 +3016,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
       }
     ]
   }
