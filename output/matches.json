@@ -1,36 +1,5 @@
 [
   {
-    "id": "foot_401880833_20261223",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Mansfield Town",
-    "team2": "Leyton Orient",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
-    "date": "2026-12-23",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1797968700000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "One Call Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1539526_20261223",
     "category": "Cricket",
     "event_name": "Bangladesh Women tour of New Zealand 2026/27",
@@ -43,8 +12,8 @@
     "time": "04:00 AM",
     "start_timestamp_ms": 1797976800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Bay Oval, Mount Maunganui",
-    "meta_keywords": "UPCOMING",
+    "description": "104/4 | BAN Women won toss & batted",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
