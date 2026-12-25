@@ -335,16 +335,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -384,16 +384,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -435,16 +435,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -484,16 +484,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -535,16 +535,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -584,16 +584,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -633,16 +633,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -682,16 +682,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -731,16 +731,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -782,16 +782,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -833,16 +833,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -884,16 +884,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -1377,16 +1377,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -1414,16 +1414,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -1451,16 +1451,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -1488,16 +1488,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -1525,16 +1525,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -1964,16 +1964,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -2746,16 +2746,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -2795,16 +2795,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -2844,16 +2844,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -2893,16 +2893,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -2942,16 +2942,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -2991,16 +2991,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -3040,16 +3040,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -3089,16 +3089,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -3138,16 +3138,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -3187,16 +3187,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -3236,16 +3236,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -3285,16 +3285,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -4321,16 +4321,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -4358,16 +4358,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -4395,16 +4395,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -4432,16 +4432,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -4469,16 +4469,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -4506,16 +4506,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2 (Philippines)",
+        "title": "Premier Sports 1",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "Premier Sports 2 (Ireland)",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
       }
     ]
   },
@@ -4604,16 +4604,16 @@
         "url": "http://160.119.77.116:8081/iptv/hd-foxsports1.stream/playlist.m3u8?@ShamimHossainOfficial"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
       }
     ]
   },
@@ -4653,16 +4653,16 @@
         "url": "http://160.119.77.116:8081/iptv/hd-foxsports1.stream/playlist.m3u8?@ShamimHossainOfficial"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
       }
     ]
   },
@@ -4702,16 +4702,16 @@
         "url": "http://160.119.77.116:8081/iptv/hd-foxsports1.stream/playlist.m3u8?@ShamimHossainOfficial"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
       }
     ]
   },
@@ -4739,16 +4739,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -4788,16 +4788,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -4837,16 +4837,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -4886,16 +4886,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -4935,16 +4935,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -4984,16 +4984,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -5033,16 +5033,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -5082,16 +5082,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -5131,16 +5131,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -5180,16 +5180,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -5229,16 +5229,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -5278,16 +5278,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
         "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
       },
       {
         "title": "beIN Sports 2 Turk",
@@ -5770,16 +5770,16 @@
         "url": "http://160.119.77.116:8081/iptv/hd-foxsports1.stream/playlist.m3u8?@ShamimHossainOfficial"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
       }
     ]
   },
@@ -5819,16 +5819,16 @@
         "url": "http://160.119.77.116:8081/iptv/hd-foxsports1.stream/playlist.m3u8?@ShamimHossainOfficial"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
       }
     ]
   },
@@ -5868,16 +5868,16 @@
         "url": "http://160.119.77.116:8081/iptv/hd-foxsports1.stream/playlist.m3u8?@ShamimHossainOfficial"
       },
       {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
         "title": "Fox Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
       }
     ]
   },
