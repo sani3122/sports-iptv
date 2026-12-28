@@ -12,7 +12,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798326000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "174/5 | New Zealand trail by 54 runs",
+    "description": "346/7 | New Zealand lead by 118 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -61,7 +61,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1798358400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "247 & 83/2 | South Africa lead by 63 runs",
+    "description": "247 & 153/2 | South Africa lead by 133 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -110,7 +110,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798412400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "174/5 | New Zealand trail by 54 runs",
+    "description": "346/7 | New Zealand lead by 118 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -159,7 +159,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1798444800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "247 & 83/2 | South Africa lead by 63 runs",
+    "description": "247 & 153/2 | South Africa lead by 133 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -208,8 +208,8 @@
     "time": "02:15 PM",
     "start_timestamp_ms": 1798445700000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
-    "meta_keywords": "UPCOMING",
+    "description": "73/3 | Strikers won toss & fielded",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -240,7 +240,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -257,7 +257,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798498800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "174/5 | New Zealand trail by 54 runs",
+    "description": "346/7 | New Zealand lead by 118 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -306,7 +306,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1798531200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "247 & 83/2 | South Africa lead by 63 runs",
+    "description": "247 & 153/2 | South Africa lead by 133 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -436,7 +436,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -453,7 +453,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798585200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "174/5 | New Zealand trail by 54 runs",
+    "description": "346/7 | New Zealand lead by 118 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -502,7 +502,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1798617600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "247 & 83/2 | South Africa lead by 63 runs",
+    "description": "247 & 153/2 | South Africa lead by 133 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -585,7 +585,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -636,7 +636,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -688,7 +688,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -734,10 +734,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -783,10 +783,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -832,10 +832,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -881,10 +881,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -930,10 +930,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -979,10 +979,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1028,10 +1028,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1077,10 +1077,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1126,10 +1126,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1175,10 +1175,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1224,10 +1224,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1273,10 +1273,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1310,10 +1310,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1347,10 +1347,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1384,10 +1384,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1421,10 +1421,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1458,10 +1458,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1495,10 +1495,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1532,10 +1532,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1569,10 +1569,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1606,10 +1606,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1643,10 +1643,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1680,10 +1680,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1717,10 +1717,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -1818,7 +1818,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -1869,7 +1869,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -1920,7 +1920,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -1971,7 +1971,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -2022,7 +2022,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -2073,7 +2073,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -2125,7 +2125,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -2176,7 +2176,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -2447,7 +2447,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -2640,10 +2640,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2689,10 +2689,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2738,10 +2738,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2787,10 +2787,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2836,10 +2836,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2885,10 +2885,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2934,10 +2934,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2983,10 +2983,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3032,10 +3032,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3081,10 +3081,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3130,10 +3130,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3179,10 +3179,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3216,10 +3216,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3253,10 +3253,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3290,10 +3290,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3327,10 +3327,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3364,10 +3364,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3401,10 +3401,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3438,10 +3438,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3475,10 +3475,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3512,10 +3512,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3564,7 +3564,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -3613,7 +3613,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -3809,7 +3809,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -3858,7 +3858,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -3907,7 +3907,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -3956,7 +3956,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -4005,7 +4005,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -4054,7 +4054,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -4103,7 +4103,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -4152,7 +4152,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -4186,10 +4186,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -4223,10 +4223,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -4260,10 +4260,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -4460,7 +4460,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -4649,7 +4649,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -4700,7 +4700,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -4751,7 +4751,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -4802,7 +4802,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -4860,10 +4860,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -5065,7 +5065,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -5114,7 +5114,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       }
     ]
   },
@@ -5193,55 +5193,6 @@
     ]
   },
   {
-    "id": "crick_1529241_20270103",
-    "category": "Cricket",
-    "event_name": "Zimbabwe tour of India 2026/27",
-    "league_priority": 11,
-    "team1": "India",
-    "team2": "Zimbabwe",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
-    "date": "2027-01-03",
-    "time": "02:30 PM",
-    "start_timestamp_ms": 1798965000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Eden Gardens, Kolkata",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1525673_20270103",
     "category": "Cricket",
     "event_name": "England tour of South Africa 2026/27",
@@ -5291,6 +5242,55 @@
     ]
   },
   {
+    "id": "crick_1529241_20270103",
+    "category": "Cricket",
+    "event_name": "Zimbabwe tour of India 2026/27",
+    "league_priority": 11,
+    "team1": "India",
+    "team2": "Zimbabwe",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
+    "date": "2027-01-03",
+    "time": "02:30 PM",
+    "start_timestamp_ms": 1798965000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Eden Gardens, Kolkata",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "155.Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.205.133.21/hls/chss1.m3u8"
+      },
+      {
+        "title": "Star Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "title": "DD Sports HD",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      }
+    ]
+  },
+  {
     "id": "crick_1545519_20270103",
     "category": "Cricket",
     "event_name": "Big Bash League",
@@ -5335,7 +5335,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -5626,7 +5626,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -5677,7 +5677,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -5728,7 +5728,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -5779,7 +5779,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -5830,7 +5830,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -5888,10 +5888,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -5937,10 +5937,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -5986,10 +5986,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -6035,10 +6035,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -6084,10 +6084,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -6133,10 +6133,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -6182,10 +6182,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -6234,7 +6234,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       },
       {
         "title": "DD Sports",
@@ -6283,7 +6283,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       },
       {
         "title": "DD Sports",
@@ -6436,7 +6436,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -6485,7 +6485,7 @@
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+        "url": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
       }
     ]
   },
@@ -6570,7 +6570,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -6628,10 +6628,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
-        "quality": "Live",
+        "title": "BEIN SPORTS 2 AFC (BDIX)",
+        "quality": "BDIX · Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
