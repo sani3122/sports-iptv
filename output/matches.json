@@ -12,7 +12,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798412400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "228 & 106/2 | Australia trail by 40 runs",
+    "description": "228 & 233/4 | Australia lead by 87 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -61,7 +61,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1798444800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "247 & 405/9 | South Africa lead by 385 runs",
+    "description": "267 & 62/4 | England require 347 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -110,7 +110,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798498800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "228 & 106/2 | Australia trail by 40 runs",
+    "description": "228 & 233/4 | Australia lead by 87 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -159,7 +159,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1798531200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "247 & 405/9 | South Africa lead by 385 runs",
+    "description": "267 & 62/4 | England require 347 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -192,6 +192,55 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1545513_20261229",
+    "category": "Cricket",
+    "event_name": "Big Bash League",
+    "league_priority": 14,
+    "team1": "Hobart Hurricanes",
+    "team2": "Melbourne Stars",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509669.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509672.png",
+    "date": "2026-12-29",
+    "time": "02:15 PM",
+    "start_timestamp_ms": 1798532100000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "204/4 | Hurricanes require 195 runs",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "FOX Cricket 501 HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://ee0c5e74.akadatel.com/iptv/QRDWGTBMDHSDGK/19146/index.m3u8"
+      },
+      {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "Star Sports 1 HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://maxotts.maxdigitaltv.com/x-media/C283/master.m3u8"
+      },
+      {
+        "title": "Star Sports 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+      },
+      {
+        "title": "Star Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -245,55 +294,6 @@
     ]
   },
   {
-    "id": "crick_1545513_20261229",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Hobart Hurricanes",
-    "team2": "Melbourne Stars",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509669.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509672.png",
-    "date": "2026-12-29",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1798532100000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Bellerive Oval, Hobart",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "FOX Cricket 501 HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://ee0c5e74.akadatel.com/iptv/QRDWGTBMDHSDGK/19146/index.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C283/master.m3u8"
-      },
-      {
-        "title": "Star Sports 2",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1528713_20261230",
     "category": "Cricket",
     "event_name": "New Zealand tour of Australia 2026/27",
@@ -306,7 +306,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798585200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "228 & 106/2 | Australia trail by 40 runs",
+    "description": "228 & 233/4 | Australia lead by 87 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -355,7 +355,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1798617600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "247 & 405/9 | South Africa lead by 385 runs",
+    "description": "267 & 62/4 | England require 347 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -6061,7 +6061,7 @@
     "time": "05:30 PM",
     "start_timestamp_ms": 1798975800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Vivekananda Yuba Bharati Krirang",
+    "description": "Kishore Bharati Krirangan",
     "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
