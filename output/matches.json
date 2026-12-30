@@ -1,103 +1,5 @@
 [
   {
-    "id": "crick_1528713_20261229",
-    "category": "Cricket",
-    "event_name": "New Zealand tour of Australia 2026/27",
-    "league_priority": 11,
-    "team1": "Australia",
-    "team2": "New Zealand",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
-    "date": "2026-12-29",
-    "time": "05:00 AM",
-    "start_timestamp_ms": 1798498800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "374 & 27/1 | New Zealand require 174 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "FOX Cricket 501 HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://ee0c5e74.akadatel.com/iptv/QRDWGTBMDHSDGK/19146/index.m3u8"
-      },
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1528713_20261230",
-    "category": "Cricket",
-    "event_name": "New Zealand tour of Australia 2026/27",
-    "league_priority": 11,
-    "team1": "Australia",
-    "team2": "New Zealand",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
-    "date": "2026-12-30",
-    "time": "05:00 AM",
-    "start_timestamp_ms": 1798585200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "374 & 27/1 | New Zealand require 174 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "FOX Cricket 501 HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://ee0c5e74.akadatel.com/iptv/QRDWGTBMDHSDGK/19146/index.m3u8"
-      },
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1548870_20261230",
     "category": "Cricket",
     "event_name": "India Women tour of South Africa 2026/27",
@@ -115,16 +17,16 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -143,55 +45,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.102.27.172:6464/Channel-1/tracks-v1a1/mono.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1545514_20261230",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Perth Scorchers",
-    "team2": "Sydney Thunder",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509670.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509674.png",
-    "date": "2026-12-30",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1798618500000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Perth Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "FOX Cricket 501 HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://ee0c5e74.akadatel.com/iptv/QRDWGTBMDHSDGK/19146/index.m3u8"
-      },
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
       }
     ]
   },
@@ -242,7 +95,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -293,7 +146,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -344,7 +197,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -395,7 +248,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -446,7 +299,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -498,7 +351,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -549,7 +402,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -577,16 +430,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -614,16 +461,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -651,16 +492,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -688,16 +523,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -725,16 +554,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -762,16 +585,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -805,22 +622,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -1009,10 +826,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1060,10 +877,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1111,10 +928,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1160,10 +977,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1211,10 +1028,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1260,10 +1077,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1309,10 +1126,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1358,10 +1175,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1407,10 +1224,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1456,10 +1273,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1507,10 +1324,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1556,10 +1373,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1593,10 +1410,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1630,10 +1447,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1667,10 +1484,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1704,10 +1521,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1741,10 +1558,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1778,10 +1595,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1815,10 +1632,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1852,10 +1669,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1889,10 +1706,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -1932,22 +1749,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -1981,22 +1798,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -2195,7 +2012,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2247,7 +2064,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2298,7 +2115,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2349,7 +2166,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2401,7 +2218,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2452,7 +2269,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2503,7 +2320,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2554,7 +2371,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -2582,10 +2399,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -2619,10 +2436,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -2656,10 +2473,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -2693,16 +2510,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2730,16 +2541,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2767,16 +2572,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2804,16 +2603,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2847,22 +2640,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -2905,16 +2698,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -2957,16 +2750,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3008,16 +2801,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3050,7 +2843,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -3101,7 +2894,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -3152,7 +2945,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -3203,7 +2996,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -3263,10 +3056,10 @@
         "url": "http://xown.site/token/stream.php?id=1363490&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -3468,7 +3261,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -3517,7 +3310,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -3545,16 +3338,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3582,16 +3369,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3613,16 +3394,16 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "DD Sports",
@@ -3662,16 +3443,16 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -3723,22 +3504,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -3781,16 +3562,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3833,16 +3614,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3885,16 +3666,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3936,16 +3717,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3988,16 +3769,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -4030,7 +3811,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -4082,7 +3863,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -4133,7 +3914,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -4185,7 +3966,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -4236,7 +4017,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -4296,10 +4077,10 @@
         "url": "http://xown.site/token/stream.php?id=1363490&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -4339,10 +4120,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -4388,10 +4169,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -4437,10 +4218,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -4494,10 +4275,10 @@
         "url": "http://xown.site/token/stream.php?id=1363490&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -4545,10 +4326,10 @@
         "url": "http://xown.site/token/stream.php?id=1363490&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -4588,10 +4369,10 @@
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -4625,22 +4406,22 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Star Sports 2 Telugu (BDIX)",
@@ -4674,22 +4455,22 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       },
       {
         "title": "Star Sports 2 Telugu (BDIX)",
@@ -4735,16 +4516,16 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -4772,16 +4553,16 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -4833,22 +4614,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -4882,22 +4663,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -4940,16 +4721,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -4982,7 +4763,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -5042,10 +4823,10 @@
         "url": "http://xown.site/token/stream.php?id=1363490&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "BeIN Sports 2 (BDIX)",
+        "title": "beIN SPORTS 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8"
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
         "title": "beIN Sports 2 France",
@@ -5085,16 +4866,16 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -5171,16 +4952,16 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -5232,22 +5013,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -5290,16 +5071,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -5332,7 +5113,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -5383,7 +5164,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -5450,7 +5231,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -5499,7 +5280,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -5548,7 +5329,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -5597,7 +5378,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -5646,7 +5427,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -5680,16 +5461,16 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -5717,16 +5498,16 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "Willow Sports",
@@ -5766,16 +5547,16 @@
     "official_tv": [],
     "stream_ads": [
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
       },
       {
         "title": "DD Sports",
@@ -5827,22 +5608,22 @@
         "url": "https://gma2.blab.email/fs2.m3u8"
       },
       {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
         "title": "155.Star Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.205.133.21/hls/chss1.m3u8"
       },
       {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
         "title": "Star Sports 2 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
       }
     ]
   },
@@ -5884,16 +5665,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -5935,16 +5716,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -5986,16 +5767,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -6028,7 +5809,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -6079,7 +5860,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -6130,7 +5911,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -6181,7 +5962,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -6232,7 +6013,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
@@ -6299,7 +6080,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -6348,7 +6129,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -6397,7 +6178,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -6446,7 +6227,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -6488,16 +6269,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -6530,7 +6311,7 @@
         "title": "TNT Sports 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=bbtsp1"
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "beIN Sports 1",
